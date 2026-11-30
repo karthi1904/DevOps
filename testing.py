@@ -1,4 +1,4 @@
-from manual_testing import divide
+from demo import divide
 
 def test_dividing_regular() :
     assert divide(100, 2) == 50.0   
